@@ -1,15 +1,17 @@
-# [WG_NAME] ([WG_ACRONYM]) Working Group
+# Stramien Taken Working Group
 
-This repository holds the work of the OSTERA [WG_NAME] Working Group.
+This repository holds the work of the OSTERA Stramien Taken Working Group.
 
-* **Chair:** [WG_CHAIR]
-* **Charter:** [WG_CHARTER_URL]
-* **Website:** [https://wg.ostera.org/[WG_ID]/](https://wg.ostera.org/[WG_ID]/)
+* **Chair:** Gershon Janssen
+* **Charter:** https://github.com/OSTERA-org-Working-Groups/stramien-taken/blob/main/01-Governance/2026-10-29-wg-stramien-taken-charter.pdf
+* **Website:** [https://wg.ostera.org/stramien-taken/](https://wg.ostera.org/stramien-taken/)
 * **Published documents:** [https://pub.ostera.org/](https://pub.ostera.org/)
 
 ## Purpose and Scope
 
-[WG_SCOPE]
+Werkgroep Stramien Taken develops and maintains Stramien Taken: an open, implementation-independent standard for tasks presented to citizens or businesses by or on behalf of municipalities. Scope: municipalities and municipal collaborative bodies.
+
+The Working Group is part of Expertisecentrum Stramien. It standardizes the meaning, information model, and interoperable exchange of Taken; it does not develop a production product and does not prescribe a specific product architecture. Internal work assignments between staff are out of scope and may be addressed in a separate Stramien standard.
 
 ## Repository Layout
 

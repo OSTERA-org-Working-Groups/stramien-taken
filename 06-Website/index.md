@@ -1,19 +1,21 @@
 ---
 layout: home
 title: Home
-hero_title: "[WG_NAME] ([WG_ACRONYM]) Working Group"
-hero_text: "[WG_SHORT_DESCRIPTION]"
+hero_title: "Stramien Taken Working Group"
+hero_text: "An open, implementation-independent standard for tasks presented to citizens or businesses by or on behalf of municipalities."
 hero_buttons:
   - label: Work Items
     url: /work-items/
   - label: Read the Charter
-    url: "[WG_CHARTER_URL]"
+    url: "https://github.com/OSTERA-org-Working-Groups/stramien-taken/blob/main/01-Governance/2026-10-29-wg-stramien-taken-charter.pdf"
     style: secondary
 ---
 
 ## Purpose and Scope
 
-[WG_SCOPE]
+Werkgroep Stramien Taken develops and maintains Stramien Taken: an open, implementation-independent standard for tasks presented to citizens or businesses by or on behalf of municipalities. Scope: municipalities and municipal collaborative bodies.
+
+The Working Group is part of Expertisecentrum Stramien. It standardizes the meaning, information model, and interoperable exchange of Taken; it does not develop a production product and does not prescribe a specific product architecture. Internal work assignments between staff are out of scope and may be addressed in a separate Stramien standard.
 
 {% comment %}
   Goals and Outcomes (optional). To show this section on the home page,

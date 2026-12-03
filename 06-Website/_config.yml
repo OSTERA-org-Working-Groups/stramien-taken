@@ -54,7 +54,7 @@ repo_url: https://github.com/OSTERA-org-Working-Groups/stramien-taken/
 
 # Settings used only by the working group pages (index.md and publications.md).
 chair: "Gershon Janssen"
-charter_url: "https://github.com/OSTERA-org-Working-Groups/stramien-taken/blob/main/01-Governance/2026-10-29-wg-stramien-taken-charter.pdf"
+charter_url: "https://github.com/OSTERA-org-Working-Groups/stramien-taken/blob/main/01-Governance/2026-10-29-wg-stramien_taken_charter.pdf"
 publications_url: "https://pub.ostera.org/"
 
 # The site bar menu. A url on this site starts with "/" and leaves out the
